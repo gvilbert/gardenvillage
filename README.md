@@ -5,4 +5,4 @@ V37 final design
 
 V38 lote D11: nueva suite, recámara 2 de 3.25 m, baño de visitas con ducha, cochera más grande. Página: https://gvilbert.github.io/gardenvillage/V38/
 
-V39 lote D11: sala de 7.00 m con techo a dos aguas, cocina sobre el muro derecho, planos REV 11. Página: https://gvilbert.github.io/gardenvillage/V39/
+V39 lote D11: sala de 7.00 m con techo a dos aguas, cocina sobre el muro derecho, techo y costados de madera, piedra negra y luz 2700 K, planos REV 13. Página: https://gvilbert.github.io/gardenvillage/V39/
